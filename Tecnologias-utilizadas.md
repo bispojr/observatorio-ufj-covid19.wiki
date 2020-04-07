@@ -1,6 +1,4 @@
-# Bem-vindo ao deolhonocorona.wiki
-
-Esta wiki tem como o objetivo apresentar como o site está estruturado.
+# Tecnologias utilizadas
 
 O site está estruturado a partir das seguintes tecnologias:
 - HTML, CSS, JavaScript;
