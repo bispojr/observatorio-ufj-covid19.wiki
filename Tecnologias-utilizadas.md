@@ -1,5 +1,3 @@
-# Tecnologias utilizadas
-
 O site está estruturado a partir das seguintes tecnologias:
 - HTML, CSS, JavaScript;
 - Framework para páginas estáticas [Jekyll](https://jekyllrb.com/)
