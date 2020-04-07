@@ -1,1 +1,4 @@
-Welcome to the observatorio-ufj-covid19 wiki!
+Esta wiki tem como o objetivo apresentar como o site está estruturado.
+
+- Tecnologias Utilizadas
+- Sistema de versionamento
