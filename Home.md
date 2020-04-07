@@ -1,4 +1,4 @@
 Esta wiki tem como o objetivo apresentar como o site está estruturado.
 
-- Tecnologias Utilizadas
-- Sistema de versionamento
+- [Tecnologias Utilizadas](https://github.com/bispojr/observatorio-ufj-covid19/wiki/Tecnologias-utilizadas)
+- [Política de Versionamento](https://github.com/bispojr/observatorio-ufj-covid19/wiki/Pol%C3%ADtica-de-Versionamento)
